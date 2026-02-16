@@ -1,0 +1,26 @@
+.card {
+  min-height: 100%;
+}
+
+.qty-btn {
+  width: 32px;
+}
+.product-img {
+    height: 400px;
+    padding: 20px;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #receiptContent, #receiptContent * {
+    visibility: visible;
+  }
+  #receiptContent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+}
